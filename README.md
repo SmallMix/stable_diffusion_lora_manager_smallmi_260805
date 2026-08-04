@@ -3,4 +3,4 @@
 
 用來可視化.safetensors集合並且整理的程式，用以清單顯示相同檔案名稱底下 .safetensors、.json、.png、.preview、.html檔案的檔案是否存在，並且可用勾選方式一次性移動所有勾選檔案的方式，進行刪除或其他整理行為
 
-![Demo/demo.png
+![Demo/I2wC1XM.png
